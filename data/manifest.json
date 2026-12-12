@@ -1,50 +1,50 @@
 {
   "source": "CFTC Public Reporting",
-  "generated_at": "2026-12-05T18:56:19.801829+00:00",
-  "since": "2026-09-06",
-  "position_rows": 629109,
+  "generated_at": "2026-12-12T12:20:06.512895+00:00",
+  "since": "2026-09-13",
+  "position_rows": 635180,
   "datasets": [
     {
       "report": "disagg_fut",
-      "source_rows": 3648,
-      "positions_processed": 18240,
-      "latest_report": "2026-12-01"
+      "source_rows": 3646,
+      "positions_processed": 18230,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "disagg_comb",
-      "source_rows": 3757,
-      "positions_processed": 18785,
-      "latest_report": "2026-12-01"
+      "source_rows": 3756,
+      "positions_processed": 18780,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "tff_fut",
-      "source_rows": 1254,
-      "positions_processed": 6270,
-      "latest_report": "2026-12-01"
+      "source_rows": 1253,
+      "positions_processed": 6265,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "tff_comb",
-      "source_rows": 1256,
-      "positions_processed": 6280,
-      "latest_report": "2026-12-01"
+      "source_rows": 1255,
+      "positions_processed": 6275,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "legacy_fut",
-      "source_rows": 4902,
-      "positions_processed": 14706,
-      "latest_report": "2026-12-01"
+      "source_rows": 4899,
+      "positions_processed": 14697,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "legacy_comb",
-      "source_rows": 5013,
-      "positions_processed": 15039,
-      "latest_report": "2026-12-01"
+      "source_rows": 5011,
+      "positions_processed": 15033,
+      "latest_report": "2026-12-08"
     },
     {
       "report": "supplemental",
       "source_rows": 169,
       "positions_processed": 507,
-      "latest_report": "2026-12-01"
+      "latest_report": "2026-12-08"
     }
   ],
   "point_in_time_verified": false
