@@ -1,50 +1,50 @@
 {
   "source": "CFTC Public Reporting",
-  "generated_at": "2026-12-13T02:15:53.848590+00:00",
-  "since": "2026-09-14",
-  "position_rows": 635180,
+  "generated_at": "2026-12-19T02:12:03.344835+00:00",
+  "since": "2026-09-20",
+  "position_rows": 647370,
   "datasets": [
     {
       "report": "disagg_fut",
-      "source_rows": 3646,
-      "positions_processed": 18230,
-      "latest_report": "2026-12-08"
+      "source_rows": 3933,
+      "positions_processed": 19665,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "disagg_comb",
-      "source_rows": 3756,
-      "positions_processed": 18780,
-      "latest_report": "2026-12-08"
+      "source_rows": 4046,
+      "positions_processed": 20230,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "tff_fut",
-      "source_rows": 1253,
-      "positions_processed": 6265,
-      "latest_report": "2026-12-08"
+      "source_rows": 1345,
+      "positions_processed": 6725,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "tff_comb",
-      "source_rows": 1255,
-      "positions_processed": 6275,
-      "latest_report": "2026-12-08"
+      "source_rows": 1349,
+      "positions_processed": 6745,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "legacy_fut",
-      "source_rows": 4899,
-      "positions_processed": 14697,
-      "latest_report": "2026-12-08"
+      "source_rows": 5278,
+      "positions_processed": 15834,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "legacy_comb",
-      "source_rows": 5011,
-      "positions_processed": 15033,
-      "latest_report": "2026-12-08"
+      "source_rows": 5395,
+      "positions_processed": 16185,
+      "latest_report": "2026-12-16"
     },
     {
       "report": "supplemental",
-      "source_rows": 169,
-      "positions_processed": 507,
-      "latest_report": "2026-12-08"
+      "source_rows": 182,
+      "positions_processed": 546,
+      "latest_report": "2026-12-16"
     }
   ],
   "point_in_time_verified": false
