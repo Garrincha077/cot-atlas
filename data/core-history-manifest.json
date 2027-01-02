@@ -2,8 +2,8 @@
   "source": "CFTC Public Reporting Environment (current, potentially revised historical series)",
   "vintage_verified": false,
   "price_data_available": false,
-  "generated_at_utc": "2026-12-26T00:40:13.131830+00:00",
-  "requested_since": "2026-09-27",
+  "generated_at_utc": "2027-01-02T01:43:21.657926+00:00",
+  "requested_since": "2026-10-04",
   "core_contracts_requested": 34,
   "core_contract_codes": [
     "13874A",
@@ -41,59 +41,59 @@
     "133741",
     "146021"
   ],
-  "sqlite_sha256_gzip": "860adaf63719f4de6be1f54b6ca180f883cd857ebe2ce5c2bdbbbd008b26b24c",
-  "compressed_bytes": 21621741,
-  "total_position_rows": 676542,
-  "total_observation_rows": 180808,
+  "sqlite_sha256_gzip": "d5106ce1b76dfa3f39cf79281321f81eb89601961180037f7c94c4bd83eabd64",
+  "compressed_bytes": 21636928,
+  "total_position_rows": 677116,
+  "total_observation_rows": 180954,
   "coverage": [
     {
       "report": "disagg_comb",
       "first": "2006-06-13",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 17,
-      "observations": 17988
+      "observations": 18005
     },
     {
       "report": "disagg_fut",
       "first": "2006-06-13",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 17,
-      "observations": 17951
+      "observations": 17968
     },
     {
       "report": "legacy_comb",
       "first": "1995-03-21",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 34,
-      "observations": 48855
+      "observations": 48889
     },
     {
       "report": "legacy_fut",
       "first": "1986-01-15",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 34,
-      "observations": 54312
+      "observations": 54346
     },
     {
       "report": "supplemental",
       "first": "2006-01-03",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 10,
-      "observations": 10582
+      "observations": 10592
     },
     {
       "report": "tff_comb",
       "first": "2006-06-13",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 17,
-      "observations": 15560
+      "observations": 15577
     },
     {
       "report": "tff_fut",
       "first": "2006-06-13",
-      "last": "2026-12-21",
+      "last": "2026-12-28",
       "contracts": 17,
-      "observations": 15560
+      "observations": 15577
     }
   ],
   "queries": [
@@ -102,56 +102,56 @@
       "dataset": "72hh-3qpy",
       "rows": 238,
       "positions": 1190,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "disagg_comb",
       "dataset": "kh3c-gbw2",
       "rows": 238,
       "positions": 1190,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "tff_fut",
       "dataset": "gpe5-46if",
       "rows": 238,
       "positions": 1190,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "tff_comb",
       "dataset": "yw9f-hn96",
       "rows": 238,
       "positions": 1190,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "legacy_fut",
       "dataset": "6dca-aqww",
       "rows": 476,
       "positions": 1428,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "legacy_comb",
       "dataset": "jun7-fc8e",
       "rows": 476,
       "positions": 1428,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     },
     {
       "report": "supplemental",
       "dataset": "4zgm-a668",
       "rows": 140,
       "positions": 420,
-      "first": "2026-09-29",
-      "last": "2026-12-21"
+      "first": "2026-10-06",
+      "last": "2026-12-28"
     }
   ]
 }
